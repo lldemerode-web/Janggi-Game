@@ -1,0 +1,11 @@
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="30" fill="#101010"/>
+  <g fill="none" stroke="#c9a45c" stroke-width="4">
+    <rect x="10" y="10" width="172" height="172" rx="24"/>
+    <path d="M96 25 L167 96 L96 167 L25 96 Z"/>
+    <path d="M96 25 V167 M25 96 H167"/>
+    <circle cx="96" cy="96" r="32" fill="#101010"/>
+  </g>
+  <text x="96" y="111" text-anchor="middle"
+    font-size="43" fill="#c9a45c">將</text>
+</svg>
